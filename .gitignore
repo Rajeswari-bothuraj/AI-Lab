@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ### IntelliJ IDEA ###
 out/
 !**/src/main/**/out/
@@ -28,3 +29,10 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+=======
+.idea/
+*.iml
+*.class
+out/
+.idea_backup/
+>>>>>>> dcc3eee2807325d1ec00226b8753171ff91fb334
